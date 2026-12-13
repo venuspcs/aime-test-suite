@@ -1,3 +1,17 @@
+# Surfaced catalog: a single "Test Suite" entry
+
+manifest.json intentionally surfaces ONE aggregate row (id ts-full, kind tool-pack,
+installer install-all.sh) under group "Test Suite" - so the Tools tab shows a single
+generic entry and does not list the individual tools. That entry's installer
+(installers/install-all.sh) runs all nine category installers in order, honoring each
+script's arch/capability guards so components this machine can't run are skipped (the
+run still succeeds). Because the app's tool-pack installer only fetches common.sh +
+the named installer, install-all.sh fetches the nine category scripts itself from the
+repo raw base at install time. Full per-tool detail (for maintenance) is kept in
+tools-index.json, which is NOT the surfaced manifest.
+
+---
+
 # How this maps to AIME's existing "Local AI > Tools" tab
 
 Studied from the 2.8.x source (branch aime-2.8-private), files under

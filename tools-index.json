@@ -1,0 +1,777 @@
+{
+  "note": "Maintenance index of every tool install-all.sh installs. This file is NOT the surfaced manifest; AIME reads manifest.json, which shows a single aggregate 'Test Suite' entry. Keep this in sync when editing the category installer scripts.",
+  "schema_version": 1,
+  "categories": [
+    "Recon",
+    "Web",
+    "Network",
+    "Wireless",
+    "Exploitation",
+    "Passwords",
+    "Post-Ex",
+    "Forensics",
+    "Reversing"
+  ],
+  "tools": [
+    {
+      "id": "ts-nmap",
+      "name": "Nmap",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Recon",
+      "summary": "Port / service / OS discovery with the NSE script engine.",
+      "license": "NPSL (Nmap Public Source License)",
+      "license_text": "Nmap - NPSL (Nmap Public Source License). Installed from its official upstream.",
+      "size_label": "20-60 MB",
+      "size_bytes": 45000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 45000000
+      },
+      "capability": null,
+      "installer": "recon",
+      "upstream": "distro package: nmap (nmap.org)"
+    },
+    {
+      "id": "ts-masscan",
+      "name": "Masscan",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Recon",
+      "summary": "Internet-scale asynchronous SYN port scanner.",
+      "license": "AGPL-3.0",
+      "license_text": "Masscan - AGPL-3.0. Installed from its official upstream.",
+      "size_label": "<5 MB",
+      "size_bytes": 4000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 4000000
+      },
+      "capability": "needs CAP_NET_RAW (host networking)",
+      "installer": "recon",
+      "upstream": "distro package: masscan"
+    },
+    {
+      "id": "ts-dnsenum",
+      "name": "dnsrecon / dnsenum",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Recon",
+      "summary": "DNS enumeration and zone-transfer checks.",
+      "license": "GPL-2.0 / GPL-3.0",
+      "license_text": "dnsrecon / dnsenum - GPL-2.0 / GPL-3.0. Installed from its official upstream.",
+      "size_label": "small",
+      "size_bytes": 3000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 3000000
+      },
+      "capability": null,
+      "installer": "recon",
+      "upstream": "distro packages: dnsrecon, dnsenum"
+    },
+    {
+      "id": "ts-whois",
+      "name": "whois",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Recon",
+      "summary": "Registry / WHOIS lookups (needs network to the registry).",
+      "license": "GPL-2.0",
+      "license_text": "whois - GPL-2.0. Installed from its official upstream.",
+      "size_label": "tiny",
+      "size_bytes": 500000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 500000
+      },
+      "capability": null,
+      "installer": "recon",
+      "upstream": "distro package: whois"
+    },
+    {
+      "id": "ts-theharvester",
+      "name": "theHarvester",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Recon",
+      "summary": "OSINT gathering of emails, hosts and subdomains from public sources.",
+      "license": "GPL-2.0",
+      "license_text": "theHarvester - GPL-2.0. Installed from its official upstream.",
+      "size_label": "small + deps",
+      "size_bytes": 15000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 15000000
+      },
+      "capability": null,
+      "installer": "recon",
+      "upstream": "pipx: theHarvester (github.com/laramies/theHarvester)"
+    },
+    {
+      "id": "ts-amass",
+      "name": "OWASP Amass",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Recon",
+      "summary": "In-depth subdomain / attack-surface enumeration.",
+      "license": "Apache-2.0",
+      "license_text": "OWASP Amass - Apache-2.0. Installed from its official upstream.",
+      "size_label": "tens of MB",
+      "size_bytes": 40000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 40000000
+      },
+      "capability": null,
+      "installer": "recon",
+      "upstream": "official GitHub release: owasp-amass/amass"
+    },
+    {
+      "id": "ts-sherlock",
+      "name": "Sherlock",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Recon",
+      "summary": "Hunt a username across many social sites.",
+      "license": "MIT",
+      "license_text": "Sherlock - MIT. Installed from its official upstream.",
+      "size_label": "small",
+      "size_bytes": 8000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 8000000
+      },
+      "capability": null,
+      "installer": "recon",
+      "upstream": "pipx: sherlock-project"
+    },
+    {
+      "id": "ts-reconng",
+      "name": "recon-ng",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Recon",
+      "summary": "Modular OSINT reconnaissance framework.",
+      "license": "GPL-3.0",
+      "license_text": "recon-ng - GPL-3.0. Installed from its official upstream.",
+      "size_label": "moderate",
+      "size_bytes": 30000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 30000000
+      },
+      "capability": null,
+      "installer": "recon",
+      "upstream": "pipx / distro package: recon-ng"
+    },
+    {
+      "id": "ts-nikto",
+      "name": "Nikto",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Web",
+      "summary": "Web server misconfiguration and known-issue scanner.",
+      "license": "GPL-2.0",
+      "license_text": "Nikto - GPL-2.0. Installed from its official upstream.",
+      "size_label": "small",
+      "size_bytes": 6000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 6000000
+      },
+      "capability": null,
+      "installer": "web",
+      "upstream": "distro package: nikto"
+    },
+    {
+      "id": "ts-ffuf",
+      "name": "ffuf",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Web",
+      "summary": "Fast web content / vhost / parameter fuzzer.",
+      "license": "MIT",
+      "license_text": "ffuf - MIT. Installed from its official upstream.",
+      "size_label": "small",
+      "size_bytes": 10000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 10000000
+      },
+      "capability": null,
+      "installer": "web",
+      "upstream": "official GitHub release: ffuf/ffuf"
+    },
+    {
+      "id": "ts-gobuster",
+      "name": "Gobuster",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Web",
+      "summary": "Directory, DNS and vhost brute-forcing.",
+      "license": "Apache-2.0",
+      "license_text": "Gobuster - Apache-2.0. Installed from its official upstream.",
+      "size_label": "small",
+      "size_bytes": 9000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 9000000
+      },
+      "capability": null,
+      "installer": "web",
+      "upstream": "official GitHub release: OJ/gobuster"
+    },
+    {
+      "id": "ts-sqlmap",
+      "name": "sqlmap",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Web",
+      "summary": "Automated SQL-injection detection and exploitation (lab use).",
+      "license": "GPL-2.0",
+      "license_text": "sqlmap - GPL-2.0. Installed from its official upstream.",
+      "size_label": "small-moderate",
+      "size_bytes": 20000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 20000000
+      },
+      "capability": null,
+      "installer": "web",
+      "upstream": "pipx / git: sqlmapproject/sqlmap"
+    },
+    {
+      "id": "ts-wpscan",
+      "name": "WPScan",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Web",
+      "summary": "WordPress vulnerability scanner.",
+      "license": "WPScan Public Source License",
+      "license_text": "WPScan - WPScan Public Source License. Installed from its official upstream.",
+      "size_label": "moderate (Ruby)",
+      "size_bytes": 60000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 60000000
+      },
+      "capability": null,
+      "installer": "web",
+      "upstream": "rubygems: wpscan"
+    },
+    {
+      "id": "ts-mitmproxy",
+      "name": "mitmproxy",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Web",
+      "summary": "Interactive HTTPS intercepting proxy (user drives the UI).",
+      "license": "MIT",
+      "license_text": "mitmproxy - MIT. Installed from its official upstream.",
+      "size_label": "moderate",
+      "size_bytes": 80000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 80000000
+      },
+      "capability": null,
+      "installer": "web",
+      "upstream": "pipx: mitmproxy"
+    },
+    {
+      "id": "ts-dirb-wordlists",
+      "name": "Content-discovery wordlists",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Web",
+      "summary": "SecLists-style directory/vhost wordlists (large; optional).",
+      "license": "MIT (SecLists)",
+      "license_text": "Content-discovery wordlists - MIT (SecLists). Installed from its official upstream.",
+      "size_label": "wordlists dominate (~1 GB)",
+      "size_bytes": 1000000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 1000000000
+      },
+      "capability": null,
+      "installer": "web",
+      "upstream": "official GitHub: danielmiessler/SecLists"
+    },
+    {
+      "id": "ts-tcpdump",
+      "name": "tcpdump",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Network",
+      "summary": "Command-line packet capture.",
+      "license": "BSD-3-Clause",
+      "license_text": "tcpdump - BSD-3-Clause. Installed from its official upstream.",
+      "size_label": "tiny",
+      "size_bytes": 1000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 1000000
+      },
+      "capability": "needs CAP_NET_RAW / host networking",
+      "installer": "network",
+      "upstream": "distro package: tcpdump"
+    },
+    {
+      "id": "ts-tshark",
+      "name": "tshark (Wireshark CLI)",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Network",
+      "summary": "Capture and decode / filter traffic on the CLI.",
+      "license": "GPL-2.0",
+      "license_text": "tshark (Wireshark CLI) - GPL-2.0. Installed from its official upstream.",
+      "size_label": "moderate",
+      "size_bytes": 60000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 60000000
+      },
+      "capability": "needs capture privileges",
+      "installer": "network",
+      "upstream": "distro package: tshark / wireshark-cli"
+    },
+    {
+      "id": "ts-responder",
+      "name": "Responder",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Network",
+      "summary": "LLMNR/NBT-NS/mDNS poisoner for lab AD testing.",
+      "license": "GPL-3.0",
+      "license_text": "Responder - GPL-3.0. Installed from its official upstream.",
+      "size_label": "small",
+      "size_bytes": 8000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 8000000
+      },
+      "capability": "needs host networking (raw sockets)",
+      "installer": "network",
+      "upstream": "git: lgandx/Responder"
+    },
+    {
+      "id": "ts-bettercap",
+      "name": "bettercap",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Network",
+      "summary": "Modern network recon and MITM framework.",
+      "license": "GPL-3.0",
+      "license_text": "bettercap - GPL-3.0. Installed from its official upstream.",
+      "size_label": "moderate",
+      "size_bytes": 30000000,
+      "arch": "amd64",
+      "fit": {
+        "min_disk_bytes": 30000000
+      },
+      "capability": "needs host networking + libpcap",
+      "installer": "network",
+      "upstream": "official GitHub release: bettercap/bettercap"
+    },
+    {
+      "id": "ts-ettercap",
+      "name": "ettercap",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Network",
+      "summary": "Classic LAN MITM suite.",
+      "license": "GPL-2.0",
+      "license_text": "ettercap - GPL-2.0. Installed from its official upstream.",
+      "size_label": "small",
+      "size_bytes": 10000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 10000000
+      },
+      "capability": "needs host networking",
+      "installer": "network",
+      "upstream": "distro package: ettercap-text-only"
+    },
+    {
+      "id": "ts-aircrack",
+      "name": "aircrack-ng suite",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Wireless",
+      "summary": "WEP/WPA capture, injection and cracking.",
+      "license": "GPL-2.0",
+      "license_text": "aircrack-ng suite - GPL-2.0. Installed from its official upstream.",
+      "size_label": "small",
+      "size_bytes": 8000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 8000000
+      },
+      "capability": "REQUIRES a Wi-Fi adapter with monitor mode + injection; software alone is not enough",
+      "installer": "wireless",
+      "upstream": "distro package: aircrack-ng"
+    },
+    {
+      "id": "ts-wifite",
+      "name": "wifite2",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Wireless",
+      "summary": "Automated wireless auditing front-end for aircrack-ng.",
+      "license": "GPL-2.0",
+      "license_text": "wifite2 - GPL-2.0. Installed from its official upstream.",
+      "size_label": "small",
+      "size_bytes": 3000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 3000000
+      },
+      "capability": "needs a monitor-mode adapter",
+      "installer": "wireless",
+      "upstream": "git: kimocoder/wifite2"
+    },
+    {
+      "id": "ts-reaver",
+      "name": "reaver / bully",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Wireless",
+      "summary": "WPS PIN attacks.",
+      "license": "GPL-2.0",
+      "license_text": "reaver / bully - GPL-2.0. Installed from its official upstream.",
+      "size_label": "small",
+      "size_bytes": 2000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 2000000
+      },
+      "capability": "needs a monitor-mode adapter",
+      "installer": "wireless",
+      "upstream": "distro packages: reaver, bully"
+    },
+    {
+      "id": "ts-metasploit",
+      "name": "Metasploit Framework",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Exploitation",
+      "summary": "Exploit runtime, payloads and session management (lab use).",
+      "license": "BSD-3-Clause (framework)",
+      "license_text": "Metasploit Framework - BSD-3-Clause (framework). Installed from its official upstream.",
+      "size_label": "large (hundreds of MB - 1+ GB)",
+      "size_bytes": 1200000000,
+      "arch": "amd64",
+      "fit": {
+        "min_disk_bytes": 1200000000
+      },
+      "capability": "x86_64; heavy RAM; best on the Rig",
+      "installer": "exploitation",
+      "upstream": "official Rapid7 nightly installer (apt.metasploit.com)"
+    },
+    {
+      "id": "ts-searchsploit",
+      "name": "searchsploit / Exploit-DB",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Exploitation",
+      "summary": "Offline search of the Exploit-DB archive.",
+      "license": "GPL-2.0",
+      "license_text": "searchsploit / Exploit-DB - GPL-2.0. Installed from its official upstream.",
+      "size_label": "DB dominates (~200 MB)",
+      "size_bytes": 200000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 200000000
+      },
+      "capability": null,
+      "installer": "exploitation",
+      "upstream": "official repo: exploit-database (gitlab.com/exploit-database/exploitdb)"
+    },
+    {
+      "id": "ts-hashcat",
+      "name": "hashcat",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Passwords",
+      "summary": "GPU-accelerated hash cracking.",
+      "license": "MIT",
+      "license_text": "hashcat - MIT. Installed from its official upstream.",
+      "size_label": "tens of MB (+ wordlists separate)",
+      "size_bytes": 50000000,
+      "arch": "amd64",
+      "fit": {
+        "min_disk_bytes": 50000000
+      },
+      "capability": "GPU strongly recommended (OpenCL/CUDA); CPU-only is slow",
+      "installer": "passwords",
+      "upstream": "official GitHub release: hashcat/hashcat"
+    },
+    {
+      "id": "ts-john",
+      "name": "John the Ripper (jumbo)",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Passwords",
+      "summary": "CPU password cracking across many hash formats.",
+      "license": "GPL-2.0",
+      "license_text": "John the Ripper (jumbo) - GPL-2.0. Installed from its official upstream.",
+      "size_label": "small-moderate",
+      "size_bytes": 40000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 40000000
+      },
+      "capability": null,
+      "installer": "passwords",
+      "upstream": "distro package: john / john-data"
+    },
+    {
+      "id": "ts-hydra",
+      "name": "hydra / medusa",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Passwords",
+      "summary": "Online login brute-forcing (SSH, HTTP, etc.) against lab services.",
+      "license": "AGPL-3.0 / GPL-2.0",
+      "license_text": "hydra / medusa - AGPL-3.0 / GPL-2.0. Installed from its official upstream.",
+      "size_label": "small",
+      "size_bytes": 5000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 5000000
+      },
+      "capability": null,
+      "installer": "passwords",
+      "upstream": "distro packages: hydra, medusa"
+    },
+    {
+      "id": "ts-wordgen",
+      "name": "crunch / cewl",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Passwords",
+      "summary": "Wordlist generation (crunch) and site-derived lists (cewl).",
+      "license": "GPL-3.0",
+      "license_text": "crunch / cewl - GPL-3.0. Installed from its official upstream.",
+      "size_label": "small",
+      "size_bytes": 3000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 3000000
+      },
+      "capability": null,
+      "installer": "passwords",
+      "upstream": "distro packages: crunch, cewl"
+    },
+    {
+      "id": "ts-rockyou",
+      "name": "rockyou wordlist",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Passwords",
+      "summary": "The classic rockyou password list (optional, large).",
+      "license": "public wordlist",
+      "license_text": "rockyou wordlist - public wordlist. Installed from its official upstream.",
+      "size_label": "~130 MB",
+      "size_bytes": 130000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 130000000
+      },
+      "capability": null,
+      "installer": "passwords",
+      "upstream": "distro package: wordlists, or SecLists upstream"
+    },
+    {
+      "id": "ts-impacket",
+      "name": "Impacket",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Post-Ex",
+      "summary": "Python SMB/Kerberos/remote-exec toolkit for AD testing.",
+      "license": "Apache-1.1 / custom (Fortra)",
+      "license_text": "Impacket - Apache-1.1 / custom (Fortra). Installed from its official upstream.",
+      "size_label": "moderate",
+      "size_bytes": 30000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 30000000
+      },
+      "capability": null,
+      "installer": "postex",
+      "upstream": "pipx: impacket (github.com/fortra/impacket)"
+    },
+    {
+      "id": "ts-netexec",
+      "name": "NetExec (nxc)",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Post-Ex",
+      "summary": "Network auth sweep and exec at scale (CrackMapExec successor).",
+      "license": "BSD-2-Clause",
+      "license_text": "NetExec (nxc) - BSD-2-Clause. Installed from its official upstream.",
+      "size_label": "moderate",
+      "size_bytes": 60000000,
+      "arch": "amd64",
+      "fit": {
+        "min_disk_bytes": 60000000
+      },
+      "capability": null,
+      "installer": "postex",
+      "upstream": "pipx: netexec (github.com/Pennyw0rth/NetExec)"
+    },
+    {
+      "id": "ts-enum4linux",
+      "name": "enum4linux-ng",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Post-Ex",
+      "summary": "SMB / Samba enumeration.",
+      "license": "GPL-3.0",
+      "license_text": "enum4linux-ng - GPL-3.0. Installed from its official upstream.",
+      "size_label": "small",
+      "size_bytes": 3000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 3000000
+      },
+      "capability": null,
+      "installer": "postex",
+      "upstream": "git: cddmp/enum4linux-ng"
+    },
+    {
+      "id": "ts-binwalk",
+      "name": "binwalk",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Forensics",
+      "summary": "Firmware / embedded file analysis and extraction.",
+      "license": "MIT",
+      "license_text": "binwalk - MIT. Installed from its official upstream.",
+      "size_label": "small",
+      "size_bytes": 5000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 5000000
+      },
+      "capability": null,
+      "installer": "forensics",
+      "upstream": "distro package / pipx: binwalk"
+    },
+    {
+      "id": "ts-exiftool",
+      "name": "ExifTool",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Forensics",
+      "summary": "Read/write file metadata.",
+      "license": "Perl (Artistic/GPL)",
+      "license_text": "ExifTool - Perl (Artistic/GPL). Installed from its official upstream.",
+      "size_label": "small",
+      "size_bytes": 8000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 8000000
+      },
+      "capability": null,
+      "installer": "forensics",
+      "upstream": "distro package: libimage-exiftool-perl"
+    },
+    {
+      "id": "ts-steghide",
+      "name": "steghide",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Forensics",
+      "summary": "Hide/extract data in images and audio (steganography).",
+      "license": "GPL-2.0",
+      "license_text": "steghide - GPL-2.0. Installed from its official upstream.",
+      "size_label": "tiny",
+      "size_bytes": 1000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 1000000
+      },
+      "capability": null,
+      "installer": "forensics",
+      "upstream": "distro package: steghide"
+    },
+    {
+      "id": "ts-volatility3",
+      "name": "Volatility 3",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Forensics",
+      "summary": "Memory-image forensics framework.",
+      "license": "Volatility Software License",
+      "license_text": "Volatility 3 - Volatility Software License. Installed from its official upstream.",
+      "size_label": "moderate + symbols",
+      "size_bytes": 80000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 80000000
+      },
+      "capability": null,
+      "installer": "forensics",
+      "upstream": "pipx: volatility3 (github.com/volatilityfoundation/volatility3)"
+    },
+    {
+      "id": "ts-radare2",
+      "name": "radare2 / rizin",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Reversing",
+      "summary": "CLI disassembly and binary analysis.",
+      "license": "LGPL-3.0",
+      "license_text": "radare2 / rizin - LGPL-3.0. Installed from its official upstream.",
+      "size_label": "moderate",
+      "size_bytes": 60000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 60000000
+      },
+      "capability": null,
+      "installer": "reversing",
+      "upstream": "distro package / git: radareorg/radare2"
+    },
+    {
+      "id": "ts-gdb",
+      "name": "gdb / gdb-multiarch",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Reversing",
+      "summary": "The GNU debugger (multi-arch).",
+      "license": "GPL-3.0",
+      "license_text": "gdb / gdb-multiarch - GPL-3.0. Installed from its official upstream.",
+      "size_label": "small-moderate",
+      "size_bytes": 40000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 40000000
+      },
+      "capability": null,
+      "installer": "reversing",
+      "upstream": "distro packages: gdb, gdb-multiarch"
+    },
+    {
+      "id": "ts-ghidra",
+      "name": "Ghidra",
+      "kind": "tool-pack",
+      "group": "Test Suite",
+      "category": "Reversing",
+      "summary": "Full reverse-engineering suite (headless scriptable).",
+      "license": "Apache-2.0",
+      "license_text": "Ghidra - Apache-2.0. Installed from its official upstream.",
+      "size_label": "~300-500 MB (needs JDK)",
+      "size_bytes": 400000000,
+      "arch": "any",
+      "fit": {
+        "min_disk_bytes": 400000000
+      },
+      "capability": "needs a JDK 17+; large",
+      "installer": "reversing",
+      "upstream": "official GitHub release: NationalSecurityAgency/ghidra"
+    }
+  ]
+}

@@ -23,8 +23,13 @@ not own or have permission to test may be a crime.
 
 ## Layout
 
-- manifest.json   - the tool catalog (one entry per installable tool/pack)
-- installers/     - idempotent installer scripts, one per category, with logging
+- manifest.json   - the surfaced catalog: a SINGLE aggregate 'Test Suite' entry
+                    (installer = install-all.sh) so the Tools tab shows one row
+- tools-index.json - maintenance-only index of every tool install-all.sh installs
+                    (NOT surfaced by the app)
+- installers/     - install-all.sh (the surfaced entry; runs every category and
+                    auto-skips what this machine can't run) plus common.sh + 9
+                    category building-block scripts
 - licenses/       - per-tool license notes
 - SCHEMA.md       - how this maps to AIME's existing Local AI > Tools tab, and the
                     app-side change 2.9.0 needs before it can actually install these
